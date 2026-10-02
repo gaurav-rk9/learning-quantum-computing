@@ -1,28 +1,24 @@
 # Theorem 8 — unit-preserving $\iff$ length-preserving
 
 ## Statement
+
 Let $U : \mathbb{C}^m \to \mathbb{C}^m$ be linear. Then
 $$
 \|Uw\| = 1 \ \text{for every unit ket}\ w \in \mathbb{C}^m
 \quad \iff \quad
 \|Uv\| = \|v\| \ \text{for every ket}\ v \in \mathbb{C}^m.
 $$
-The left-hand side is *unit-preserving*; the right-hand side is
-*length-preserving* (see [[definitions]]).
+The left-hand side is [[vocabulary#^unit-preserving-map|unit-preserving]]; the right-hand side is [[vocabulary#^length-preserving-map|length-preserving]].
 
 ## Proof
 
-**($\Leftarrow$)** Assume $\|Uv\| = \|v\|$ for every ket $v$. For any unit ket
-$w$: $\|Uw\| = \|w\| = 1$.
+**($\Leftarrow$)** Assume $\|Uv\| = \|v\|$ for every ket $v$. For any unit ket $w$: $\|Uw\| = \|w\| = 1$.
 
 **($\Rightarrow$)** Assume $\|Uw\| = 1$ for every unit ket $w$.
 
-**Case $v = 0$.** By linearity, $U(0) = U(0 \cdot 0) = 0 \cdot U(0) = 0$, so
-$Uv = 0 = v$, hence $\|Uv\| = \|v\|$.
+**Case $v = 0$.** By linearity, $U(0) = U(0 \cdot 0) = 0 \cdot U(0) = 0$, so $Uv = 0 = v$, hence $\|Uv\| = \|v\|$.
 
-**Case $v \ne 0$.** By [[thm-02-self-inner-product-nonneg|Theorem 2]],
-$\|v\|^2 = \sum_k |v_k|^2$. Since $v \ne 0$, at least one $v_k \ne 0$, so
-$|v_k|^2 > 0$ and the sum is strictly positive; hence $\|v\| > 0$.
+**Case $v \ne 0$.** By [[thm-02-self-inner-product-nonneg|Theorem 2]], $\|v\|^2 = \sum_k |v_k|^2$. Since $v \ne 0$, at least one $v_k \ne 0$, so $|v_k|^2 > 0$ and the sum is strictly positive; hence $\|v\| > 0$.
 
 Set $c := \|v\| \in \mathbb{R}_{>0}$ and $w := v/c$; then
 $$
@@ -30,8 +26,7 @@ $$
 $$
 so $w$ is a unit ket. By hypothesis, $\|Uw\| = 1$, i.e. $\langle Uw \mid Uw \rangle = 1$.
 
-By linearity of $U$, $Uv = U(c\,w) = c\,Uw$. Compute $\|Uv\|^2$ entrywise
-(using $c \in \mathbb{R}$, so $\bar c = c$):
+By linearity of $U$, $Uv = U(c\,w) = c\,Uw$. Compute $\|Uv\|^2$ entrywise (using $c \in \mathbb{R}$, so $\bar c = c$):
 $$
 \|Uv\|^2 = \langle Uv \mid Uv \rangle
 = \sum_k \overline{c\,(Uw)_k}\,c\,(Uw)_k

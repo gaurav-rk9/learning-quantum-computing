@@ -1,14 +1,15 @@
 # Theorem 4 — $(AB)^\dagger = B^\dagger A^\dagger$
 
 ## Statement
+
 For an $m \times n$ matrix $A$ and an $n \times p$ matrix $B$:
 $$
 (AB)^\dagger = B^\dagger A^\dagger.
 $$
 
 ## Proof
-Compare entry $(i, j)$ of each side, using the definitions of matrix product,
-transpose, and complex conjugation:
+
+Compare entry $(i, j)$ of each side, using the definitions of matrix product, transpose, and complex conjugation:
 $$
 ((AB)^\dagger)_{ij}
 = \overline{(AB)_{ji}}
@@ -19,5 +20,5 @@ $$
 $$
 
 ## Corollary
-For $U \in \mathbb{C}^{n \times n}$ and $v \in \mathbb{C}^n$ (an $n \times 1$
-matrix): $(Uv)^\dagger = v^\dagger U^\dagger$.
+
+For $U \in \mathbb{C}^{n \times n}$ and $v \in \mathbb{C}^n$ (an $n \times 1$ matrix): $(Uv)^\dagger = v^\dagger U^\dagger$.
