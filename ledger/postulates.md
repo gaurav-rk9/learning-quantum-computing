@@ -1,7 +1,7 @@
 # Postulates — accepted as given, never proven
 
 Physical assumptions of the model. Mathematical terms are defined in
-`definitions.md`.
+[[definitions]].
 
 ## Primitive terms (undefined)
 These words are **not** defined within this framework. They name physical things
@@ -19,23 +19,26 @@ A **qubit** is a system with exactly two outcomes.
 unit ket — that represents a state.)
 
 ## Postulates
-Fix a system, **considered on its own**, whose measurement has `m` outcomes,
-labelled `0, 1, …, m−1`. ("On its own" = not part of a larger system whose state
-we are tracking. A system that is part of a larger one need not have a state
-vector of its own; describing such a part is deferred and, if needed, will be a
-separate added postulate.)
+Fix a system, **considered on its own**, whose measurement has $m$ outcomes,
+labelled $0, 1, \ldots, m-1$. ("On its own" = not part of a larger system whose
+state we are tracking. A system that is part of a larger one need not have a
+state vector of its own; describing such a part is deferred and, if needed,
+will be a separate added postulate.)
 
 - **State-space postulate** — the system's state is represented by a unit ket in
-  `ℂ^m`, called its **state vector**. (A qubit is the case `m = 2`.)
+  $\mathbb{C}^m$, called its **state vector**. (A qubit is the case $m = 2$.)
 
-- **Born rule** — for a system with state vector `Σ_k c_k |k⟩`, measurement yields
-  outcome `k` with probability `|c_k|²`.
+- **Born rule** — for a system with state vector $v$, measurement yields
+  outcome $k$ with probability $|v_k|^2$, where $v_k$ is entry $k$ of $v$.
+  (Equivalently, writing $v = \sum_j c_j |j\rangle$: probability of outcome $k$
+  is $|c_k|^2$, since $c_k = v_k$ by
+  [[thm-01-unique-expansion-in-basis|Theorem 1]].)
 
-- **Collapse** — if a measurement yields outcome `k`, the state vector immediately
-  after the measurement is `|k⟩`.
+- **Collapse** — if a measurement yields outcome $k$, the state vector
+  immediately after the measurement is $|k\rangle$.
 
-- **Nature of operations** — a physical operation on a system is a linear map that
-  sends state vectors to state vectors.
+- **Nature of operations** — a physical operation on a system is a
+  unit-preserving map on $\mathbb{C}^m$ (see [[definitions]]).
 
 - **Exhaustive procedure set** — the only procedures available are {prepare a
   state vector, apply an operation, compose systems, measure}.

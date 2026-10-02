@@ -1,17 +1,18 @@
 # Theorem 1 — every ket has a unique expansion in the standard basis
 
 ## Statement
-Fix a positive integer `m`. For every ket `v ∈ ℂ^m` there exist unique scalars
-`c_0, …, c_{m−1} ∈ ℂ` with `v = Σ_k c_k |k⟩`, and each `c_k` is the
-`(k+1)`-th entry of `v`.
+Fix a positive integer $m$. For every ket $v \in \mathbb{C}^m$ there exist
+unique scalars $c_0, \ldots, c_{m-1} \in \mathbb{C}$ with
+$v = \sum_k c_k |k\rangle$, and each $c_k$ is entry $k$ of $v$.
 
 ## Proof
-Write `v` with entries `v_0, …, v_{m−1}` (so `v_k` is the `(k+1)`-th entry).
+Write $v$ with entries $v_0, \ldots, v_{m-1}$.
 
-**Existence.** Take `c_k = v_k`. By scaling and addition, `Σ_k v_k |k⟩` is the
-ket whose `(j+1)`-th entry is `Σ_k v_k (|k⟩)_{j+1} = v_j` (since `|k⟩` has a `1`
-in entry `k+1` and `0` elsewhere, only the `k=j` term survives). That ket is `v`.
+**Existence.** Take $c_k = v_k$. By scaling and addition, $\sum_k v_k |k\rangle$
+is the ket whose entry $j$ is
+$\sum_k v_k\, (|k\rangle)_j = v_j$ (since $|k\rangle$ has a $1$ in entry $k$
+and $0$ elsewhere, only the $k=j$ term survives). That ket is $v$.
 
-**Uniqueness.** Suppose `Σ_k c_k |k⟩ = Σ_k c'_k |k⟩`. Subtracting,
-`Σ_k (c_k − c'_k)|k⟩ = 0`. Its `(j+1)`-th entry is `c_j − c'_j`, which must be
-`0`; so `c_j = c'_j` for every `j`. ∎
+**Uniqueness.** Suppose $\sum_k c_k |k\rangle = \sum_k c'_k |k\rangle$.
+Subtracting, $\sum_k (c_k - c'_k)|k\rangle = 0$. Its entry $j$ is
+$c_j - c'_j$, which must be $0$; so $c_j = c'_j$ for every $j$. $\blacksquare$
