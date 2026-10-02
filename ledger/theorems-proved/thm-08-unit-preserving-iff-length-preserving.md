@@ -18,7 +18,7 @@ The left-hand side is [[vocabulary#^unit-preserving-map|unit-preserving]]; the r
 
 **Case $v = 0$.** By linearity, $U(0) = U(0 \cdot 0) = 0 \cdot U(0) = 0$, so $Uv = 0 = v$, hence $\|Uv\| = \|v\|$.
 
-**Case $v \ne 0$.** By [[thm-02-self-inner-product-nonneg|Theorem 2]], $\|v\|^2 = \sum_k |v_k|^2$. Since $v \ne 0$, at least one $v_k \ne 0$, so $|v_k|^2 > 0$ and the sum is strictly positive; hence $\|v\| > 0$.
+**Case $v \ne 0$.** By [[thm-02-self-inner-product#^zero-iff-zero|Theorem 2 clause 3]] and [[thm-02-self-inner-product#^nonneg|non-negativity]], $\langle v | v \rangle > 0$, so $\|v\| = \sqrt{\langle v|v\rangle} > 0$.
 
 Set $c := \|v\| \in \mathbb{R}_{>0}$ and $w := v/c$; then
 $$

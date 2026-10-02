@@ -20,7 +20,7 @@ An Obsidian vault of course notes for quantum computing, kept as a **ledger**: d
 ## Non-obvious conventions
 
 - **Indices start at 0** (rows, columns, basis kets). Ranges are written `0 \le i \le n-1`.
-- **Kets/bras.** Kets are $m \times 1$ matrices; `\langle\varphi| := |\varphi\rangle^\dagger`. `|k\rangle` labels — the "$k$" is a name, not a value.
+- **Kets/bras.** Kets are $m \times 1$ matrices; `\langle\varphi| := |\varphi\rangle^\dagger`. `|k\rangle_m` labels — the "$k$" is a name, not a value; the subscript $m$ names the ambient space $\mathbb{C}^m$ and is **always written** for standard basis kets (never dropped even when unambiguous). Name-labeled kets like `|\psi\rangle`, `|+\rangle` are declared to live in some $\mathbb{C}^m$ in prose and do not take a subscript.
 - **Ambient math is assumed** (see README). Don't add postulates for standard real/complex arithmetic, finite sums, or first-order logic.
 - **Definitions cite theorems only for well-posedness** (existence/uniqueness of the object being named), never for motivation.
 - **No forward references.** Don't write "used later for…", "matters because…", "justifies …", etc. A theorem states and proves a claim; it does not announce what downstream entry it enables. Each entry stands alone.
@@ -36,14 +36,14 @@ The split between `definitions/vocabulary.md` and `definitions/catalogue.md` is 
 - **Vocabulary (schemas).** Predicates, properties, and parameterized templates. If the entry has free parameters (a size $m$, an index $k$, a matrix variable $A$), or names a property a class of objects can have ("unitary", "length-preserving"), it belongs here. Vocabulary is the language postulates and theorems are stated in.
 - **Catalogue (specimens).** One specific object with its own distinctive name. If the entry names *one* matrix or *one* state — Hadamard $H$, the Pauli $X$, $|+\rangle$, CNOT — and that name is not just "pick these parameter values in a schema", it belongs here.
 
-**Distinctive-name test.** An object earns a catalogue entry iff it has a distinctive name beyond any schema it instantiates. If the only way to refer to it is by plugging values into a schema (e.g. "$|0\rangle$ in $\mathbb{C}^2$" is the $(m=2, k=0)$ case of the standard-basis-kets schema), no catalogue entry — it stays implicit under the schema.
+**Distinctive-name test.** An object earns a catalogue entry iff it has a distinctive name beyond any schema it instantiates. If the only way to refer to it is by plugging values into a schema (e.g. $|0\rangle_2$ is the $(m=2, k=0)$ case of the standard-basis-kets schema), no catalogue entry — it stays implicit under the schema.
 
 Worked cases:
 
-- `unitary matrix`, `identity matrix I_n`, `standard basis kets |k\rangle` — all schemas → vocabulary.
+- `unitary matrix`, `identity matrix I_n`, `standard basis kets |k\rangle_m` — all schemas → vocabulary.
 - `H`, `X`, `Z`, later `CNOT`, `SWAP` — specific matrices with distinctive names → catalogue.
 - `|+\rangle`, `|-\rangle`, later Bell states — specific states with distinctive symbols → catalogue.
-- `|0\rangle` in $\mathbb{C}^2$ alone — no catalogue entry; covered by the standard-basis-kets schema in vocabulary.
+- `|0\rangle_2` alone — no catalogue entry; covered by the standard-basis-kets schema in vocabulary.
 - Hypothetical `H_n := H^{\otimes n}` (later, if needed) — parameterized by $n$ → schema → vocabulary. `H` itself remains a specimen in catalogue.
 - "The three Pauli matrices" as a collection — schema → vocabulary. Each of `X`, `Y`, `Z` individually — specimen → catalogue.
 

@@ -16,7 +16,7 @@ Everything the ledger *does* postulate lives in [[postulates]] and concerns the 
 - [[vocabulary]] — **schemas**: predicates and parameterized objects (matrix, ket, unitary matrix, standard basis kets, identity matrix, …). The language the postulates and theorems are stated in.
 - [[catalogue]] — **specimens**: specific objects with their own names (Hadamard $H$, later $X$, $Z$, $|+\rangle$, CNOT, …). Referenced by name in worked examples; instantiate schemas but have a distinctive symbol beyond them.
 
-The line between the two is syntactic: an entry with free parameters or that names a property is a schema (vocabulary); an entry naming one specific object is a specimen (catalogue). An instance of a schema without its own distinctive name (e.g. $|0\rangle$ in $\mathbb{C}^2$) stays implicit under the schema and is not catalogued.
+The line between the two is syntactic: an entry with free parameters or that names a property is a schema (vocabulary); an entry naming one specific object is a specimen (catalogue). An instance of a schema without its own distinctive name (e.g. $|0\rangle_2$) stays implicit under the schema and is not catalogued.
 
 ## House rules
 
@@ -28,7 +28,7 @@ The line between the two is syntactic: an entry with free parameters or that nam
 - [[catalogue]] — specimens: named specific objects.
 - `theorems-proved/` — one numbered file per theorem whose proof we covered. Theorems are numbered so a later theorem can cite an earlier one as given.
     - [[thm-01-unique-expansion-in-basis|Theorem 1]] — every ket has a unique expansion in the standard basis
-    - [[thm-02-self-inner-product-nonneg|Theorem 2]] — $\langle v \mid v \rangle$ is a non-negative real
+    - [[thm-02-self-inner-product|Theorem 2]] — self-inner-product: entrywise form $\langle v | v \rangle = \sum_k |v_k|^2$; positive-definiteness
     - [[thm-03-matrix-multiplication-associative|Theorem 3]] — matrix multiplication is associative
     - [[thm-04-dagger-reverses-product|Theorem 4]] — $(AB)^\dagger = B^\dagger A^\dagger$
     - [[thm-05-vAv-zero-implies-A-zero|Theorem 5]] — $\langle v \mid A v \rangle = 0\ \forall\, v \in \mathbb{C}^n \implies A = 0$
@@ -36,6 +36,7 @@ The line between the two is syntactic: an entry with free parameters or that nam
     - [[thm-07-linear-map-is-matrix|Theorem 7]] — every linear map is multiplication by a unique matrix
     - [[thm-08-unit-preserving-iff-length-preserving|Theorem 8]] — unit-preserving $\iff$ length-preserving
     - [[thm-09-length-preserving-iff-UdaggerU-I|Theorem 9]] — length-preserving $\iff U^\dagger U = I$
-    - [[thm-10-composite-state-space|Theorem 10]] — composite state space: $\mathbb{C}^{mn}$ with basis $|i\rangle \otimes |j\rangle$
+    - [[thm-10-composite-state-space|Theorem 10]] — composite state space $\mathbb{C}^{mn}$; product-index kets ($|i\rangle_m \otimes |j\rangle_n$) form a basis
+    - [[thm-11-norm-of-tensor-product|Theorem 11]] — $\|\,|\psi\rangle \otimes |\varphi\rangle\,\|^2 = \|\psi\|^2 \cdot \|\varphi\|^2$
 - [[theorems-todo]] — genuine theorems still to prove (and prerequisites). On proof, a theorem moves here → `theorems-proved/` and takes the next number.
 - [[value-revisit-later]] — significance to demonstrate later, not oversell now.
